@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-04-04T19:29:09.613505",
+  "events": [
+    {
+      "timestamp": "2026-04-04T19:29:09.614147",
+      "type": "event",
+      "data": {
+        "type": "logs",
+        "content": "mcp_init",
+        "output": "\ud83d\udd27 MCP enabled with strategy 'fast' and 2 server(s)"
+      }
+    }
+  ],
+  "content": {
+    "query": "",
+    "sources": [],
+    "context": [],
+    "report": "",
+    "costs": 0.0
+  }
+}
